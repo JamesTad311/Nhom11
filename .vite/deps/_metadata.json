@@ -1,0 +1,64 @@
+{
+  "hash": "d9a135b4",
+  "configHash": "a16fc355",
+  "lockfileHash": "e3b0c442",
+  "browserHash": "831846f7",
+  "optimized": {
+    "axios": {
+      "src": "../../client/node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "4f86aa7d",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../client/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "f775840d",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../client/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "cb20e426",
+      "needsInterop": true
+    },
+    "react-icons/fa": {
+      "src": "../../client/node_modules/react-icons/fa/index.mjs",
+      "file": "react-icons_fa.js",
+      "fileHash": "bdd984ca",
+      "needsInterop": false
+    },
+    "react-router-dom": {
+      "src": "../../client/node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "b5ae43fd",
+      "needsInterop": false
+    },
+    "react-toastify": {
+      "src": "../../client/node_modules/react-toastify/dist/index.mjs",
+      "file": "react-toastify.js",
+      "fileHash": "76a3c45c",
+      "needsInterop": false
+    },
+    "recharts": {
+      "src": "../../client/node_modules/recharts/es6/index.js",
+      "file": "recharts.js",
+      "fileHash": "78a7e05b",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-UN3S7LGG": {
+      "file": "chunk-UN3S7LGG.js"
+    },
+    "chunk-SKE33ECL": {
+      "file": "chunk-SKE33ECL.js"
+    },
+    "chunk-ST3YB6A6": {
+      "file": "chunk-ST3YB6A6.js"
+    },
+    "chunk-G3PMV62Z": {
+      "file": "chunk-G3PMV62Z.js"
+    }
+  }
+}
