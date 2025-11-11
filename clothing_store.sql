@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Máy chủ: 127.0.0.1
--- Thời gian đã tạo: Th10 04, 2025 lúc 06:35 PM
+-- Thời gian đã tạo: Th10 11, 2025 lúc 08:39 PM
 -- Phiên bản máy phục vụ: 10.4.32-MariaDB
 -- Phiên bản PHP: 8.2.12
 
@@ -191,7 +191,7 @@ CREATE TABLE `order` (
 --
 
 INSERT INTO `order` (`id`, `user_id`, `cart_id`, `order_status_id`, `payment_method_id`, `payment_status_id`, `shipment_id`, `voucher_id`, `user_address_id`, `subtotal`, `shipping_fee`, `discount_amount`, `total_amount`, `note`, `order_date`, `created_at`, `updated_at`, `vnpay_transaction_ref`, `vnpay_transaction_no`, `vnpay_response_code`, `vnpay_bank_code`, `vnpay_pay_date`) VALUES
-(17, 4, NULL, 1, 1, 1, 4, NULL, 5, 300000, 0, 0, 300000, '', '2025-11-04 17:32:55', '2025-11-04 17:32:55', '2025-11-04 17:32:55', NULL, NULL, NULL, NULL, NULL);
+(17, 4, NULL, 5, 1, 2, 4, NULL, 5, 300000, 0, 0, 300000, '', '2025-11-04 17:32:55', '2025-11-04 17:32:55', '2025-11-04 19:27:05', NULL, NULL, NULL, NULL, NULL);
 
 -- --------------------------------------------------------
 
